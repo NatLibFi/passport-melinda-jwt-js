@@ -1,5 +1,8 @@
-import {sign as jwtSign, type Algorithm, type JwtPayload, type Secret} from 'jsonwebtoken';
+import jsonwebtoken, {type Algorithm, type JwtPayload, type Secret} from 'jsonwebtoken';
 import {ExtractJwt, Strategy as JwtStrategy, type VerifiedCallback} from 'passport-jwt';
+
+// jsonwebtoken is a CommonJS module: Node does not find 'sign' as a named export
+const {sign: jwtSign} = jsonwebtoken;
 
 export class MelindaJwtStrategy extends JwtStrategy { }
 
