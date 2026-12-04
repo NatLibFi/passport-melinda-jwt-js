@@ -1,4 +1,4 @@
-# Passport authentication strategy for Melinda using jwt tokens
+# Passport authentication strategy for Melinda using jwt tokens [![NPM Version](https://img.shields.io/npm/v/@natlibfi/passport-melinda-jwt.svg)](https://npmjs.org/package/@natlibfi/passport-melinda-jwt)
 
 Melinda implementation of passport + jwt token authorization
 
